@@ -1,0 +1,4 @@
+Change Component Designator: OldDesignator=Nut1 NewDesignator=Button1
+Change Component Designator: OldDesignator=Nut2 NewDesignator=Button2
+Added Component: Designator=J?(1S_18650_PTH)
+Added Member To Class: ClassName=LineFollower2 Member=Component J? 1S_18650

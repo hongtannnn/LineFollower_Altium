@@ -1,0 +1,3 @@
+Added Pin To Net: NetName=VIN Pin=PIN-1
+Added Pin To Net: NetName=VIN Pin=SW1-2
+Change Net Name : Old Net Name=VIN New Net Name=7.4V

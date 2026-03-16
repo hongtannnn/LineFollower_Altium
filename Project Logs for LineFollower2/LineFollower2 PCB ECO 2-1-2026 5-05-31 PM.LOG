@@ -1,0 +1,92 @@
+Change Component Designator: OldDesignator=Nut1 NewDesignator=Button1
+Change Component Designator: OldDesignator=Nut2 NewDesignator=Button2
+Change Component Designator: OldDesignator=R9 NewDesignator=R11
+Change Component Designator: OldDesignator=R10 NewDesignator=R12
+Change Component Designator: OldDesignator=R11 NewDesignator=R13
+Change Component Designator: OldDesignator=R12 NewDesignator=R14
+Change Component Designator: OldDesignator=R13 NewDesignator=R15
+Change Component Designator: OldDesignator=R14 NewDesignator=R16
+Change Component Designator: OldDesignator=R15 NewDesignator=R17
+Change Component Designator: OldDesignator=R16 NewDesignator=R18
+Change Component Designator: OldDesignator=R17 NewDesignator=R21
+Added Component: Designator=R9(R1/4W)
+Add component (AddParameter): Name = "Value"; Value = "R1/4W - 1K"; VariantName = "[No Variations]"
+Added Component: Designator=R10(R1/4W)
+Add component (AddParameter): Name = "Value"; Value = "R1/4W - 1K"; VariantName = "[No Variations]"
+Added Component: Designator=R19(R1/4W)
+Add component (AddParameter): Name = "Value"; Value = "R1/4W - 1K"; VariantName = "[No Variations]"
+Added Component: Designator=R20(R1/4W)
+Add component (AddParameter): Name = "Value"; Value = "R1/4W - 1K"; VariantName = "[No Variations]"
+Added Component: Designator=U11(QRE1113)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://br.mouser.com/datasheet/2/308/QRE1113_D-1814544.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey PN"; Value = "512-QRE1113GR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB PN"; Value = "C232862"; VariantName = "[No Variations]"
+Added Component: Designator=U12(QRE1113)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://br.mouser.com/datasheet/2/308/QRE1113_D-1814544.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digikey PN"; Value = "512-QRE1113GR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB PN"; Value = "C232862"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=PB1 Pin=R2-2
+Added Pin To Net: NetName=PB0 Pin=R3-2
+Added Pin To Net: NetName=3.3V Pin=R9-1
+Added Pin To Net: NetName=3.3V Pin=R10-1
+Added Pin To Net: NetName=3.3V Pin=R19-1
+Added Pin To Net: NetName=3.3V Pin=R20-1
+Added Pin To Net: NetName=PB1 Pin=U1-3
+Added Pin To Net: NetName=PB0 Pin=U2-3
+Change Net Name : Old Net Name=NetR10_2 New Net Name=NetR12_2
+Change Net Name : Old Net Name=NetR11_2 New Net Name=NetR13_2
+Change Net Name : Old Net Name=NetR12_2 New Net Name=NetR14_2
+Change Net Name : Old Net Name=NetR13_2 New Net Name=NetR15_2
+Change Net Name : Old Net Name=NetR14_2 New Net Name=NetR16_2
+Change Net Name : Old Net Name=NetR15_2 New Net Name=NetR17_2
+Change Net Name : Old Net Name=NetR16_2 New Net Name=NetR18_2
+Change Net Name : Old Net Name=NetR17_2 New Net Name=NetR21_2
+Change Net Name : Old Net Name=PA0 New Net Name=NetR11_2
+Added Pin To Net: NetName=NetR4_2 Pin=R4-2
+Added Pin To Net: NetName=NetR4_2 Pin=U3-3
+Added Pin To Net: NetName=NetR4_2 Pin=U10-32
+Added Net: Name=NetR4_2
+Added Pin To Net: NetName=NetR5_2 Pin=R5-2
+Added Pin To Net: NetName=NetR5_2 Pin=U4-3
+Added Pin To Net: NetName=NetR5_2 Pin=U10-31
+Added Net: Name=NetR5_2
+Added Pin To Net: NetName=NetR6_2 Pin=R6-2
+Added Pin To Net: NetName=NetR6_2 Pin=U5-3
+Added Pin To Net: NetName=NetR6_2 Pin=U10-30
+Added Net: Name=NetR6_2
+Added Pin To Net: NetName=NetR7_2 Pin=R7-2
+Added Pin To Net: NetName=NetR7_2 Pin=U6-3
+Added Pin To Net: NetName=NetR7_2 Pin=U10-29
+Added Net: Name=NetR7_2
+Added Pin To Net: NetName=NetR8_2 Pin=R8-2
+Added Pin To Net: NetName=NetR8_2 Pin=U7-3
+Added Pin To Net: NetName=NetR8_2 Pin=U10-28
+Added Net: Name=NetR8_2
+Added Pin To Net: NetName=NetR9_2 Pin=R9-2
+Added Pin To Net: NetName=NetR9_2 Pin=U10-27
+Added Pin To Net: NetName=NetR9_2 Pin=U11-3
+Added Net: Name=NetR9_2
+Added Pin To Net: NetName=NetR10_2 Pin=R10-2
+Added Pin To Net: NetName=NetR10_2 Pin=U10-26
+Added Pin To Net: NetName=NetR10_2 Pin=U12-3
+Added Net: Name=NetR10_2
+Added Pin To Net: NetName=NetR19_2 Pin=R19-2
+Added Pin To Net: NetName=NetR19_2 Pin=U11-1
+Added Net: Name=NetR19_2
+Added Pin To Net: NetName=NetR20_2 Pin=R20-2
+Added Pin To Net: NetName=NetR20_2 Pin=U12-1
+Added Net: Name=NetR20_2
+Added Pin To Net: NetName=NetU11_2 Pin=U11-2
+Added Pin To Net: NetName=NetU11_2 Pin=U11-4
+Added Net: Name=NetU11_2
+Added Pin To Net: NetName=NetU12_2 Pin=U12-2
+Added Pin To Net: NetName=NetU12_2 Pin=U12-4
+Added Net: Name=NetU12_2
+Added Member To Class: ClassName=LineFollower2 Member=Component R18 220
+Added Member To Class: ClassName=LineFollower2 Member=Component R19 220
+Added Member To Class: ClassName=LineFollower2 Member=Component R20 220
+Added Member To Class: ClassName=LineFollower2 Member=Component R21 220
+Added Member To Class: ClassName=LineFollower2 Member=Component U11 QRE1113
+Added Member To Class: ClassName=LineFollower2 Member=Component U12 QRE1113

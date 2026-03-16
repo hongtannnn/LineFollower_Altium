@@ -1,0 +1,13 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [LineFollower2.PrjPcb]
+   Generated File[LineFollower2-Plated.TXT]
+   Generated File[LineFollower2-NonPlated.TXT]
+   Generated File[LineFollower2.LDP]
+   Generated File[LineFollower2.DRR]
+
+
+Files Generated   : 4
+Documents Printed : 0
+
+Finished Output Generation At 6:15:12 PM On 2/1/2026

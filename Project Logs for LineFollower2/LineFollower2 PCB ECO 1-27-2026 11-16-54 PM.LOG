@@ -1,0 +1,5 @@
+Change Component Designator: OldDesignator=J1 NewDesignator=Ha ap
+Change Component Designator: OldDesignator=P1 NewDesignator=PIN
+Change Component Designator: OldDesignator=P2 NewDesignator=IN
+Change Component Designator: OldDesignator=P5 NewDesignator=OUT
+Change Net Name : Old Net Name=NetP1_1 New Net Name=NetPIN_1

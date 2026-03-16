@@ -1,0 +1,8 @@
+Removed Pin From Net: NetName=3.3V Pin=Ha ap-1
+Removed Pin From Net: NetName=3.3V Pin=JP1-1
+Removed Pin From Net: NetName=3.3V Pin=SW1-3
+Change Net Name : Old Net Name=NetPIN_1 New Net Name=11.1V
+Added Pin To Net: NetName=VIN Pin=Ha ap-1
+Added Pin To Net: NetName=VIN Pin=JP1-1
+Added Pin To Net: NetName=VIN Pin=SW1-3
+Added Net: Name=VIN

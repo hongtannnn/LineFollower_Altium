@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=3.3V Pin=Button1-2
+Removed Pin From Net: NetName=3.3V Pin=Button2-2
+Added Pin To Net: NetName=3.3V Pin=Button1-3
+Added Pin To Net: NetName=3.3V Pin=Button2-4
